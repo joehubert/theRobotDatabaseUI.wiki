@@ -19,7 +19,7 @@ This page describes application functionality that will automatically link submi
 * If the link is already in the database, the system will indicate so and display the currently linked items
 * The user can remove and add links as per the standard use case
 
-#### Non-Authenticated User Clicks Link
+#### Non-Authenticated User Searches for Articles
 1. The user clicks the News and Info menu link
 1. The system displays the News and Info main page and defaults to the recently added links tab
 1. The user clicks a link
@@ -31,6 +31,13 @@ This page describes application functionality that will automatically link submi
 * The user enters search criteria and clicks the action: Search
 * The system returns links that match the criteria
 * Refer to use case above for details on clicking links
+
+#### Non-Authenticated Reader Reads News Feed
+In this use case, the user browses the list of posts, most recent first...
+But the added value to using the Robot Database feed as to other feeds, is the "glossary type" linking for each article:
+* When the user clicks an article link, the article content is displayed in an inner div.
+* The outer div contains links to organizations, persons, and robot records stored in the robot database
+* So if an article mentions a particular organization, the reader can click that link and display the Robot Database page for that organization...
 
 ##### Use Case Supporting Details
 ###### Submit Link Page
