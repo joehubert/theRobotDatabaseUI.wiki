@@ -1,3 +1,5 @@
+Back to [[Application Requirements|Application-Requirements]]
+
 ## Overview
 This page describes the basic page constructs that will be used in the application.
 ### Page Type Summary
@@ -29,10 +31,14 @@ There will be a set of page types that the application will utilize in different
     * Latest: a list page of links sorted by published date or date added 
 
 #### Detail Pages
-* details
-* toc on right...pinned
-* 
-
+* These pages will display read-only details for the selected item.
+* These pages are reached from
+    * List views
+    * Search result views
+    * Random navbar item selection
+* For objects like organizations and robots that have many categories of properties, the details page will have a right-hand pinned table of contents that will link to and indicate the current section of detail (see materializecss example) 
 
 #### Create/Edit Pages
 * These pages are only used by the authorized admin user
+* These pages will allow the admin user to create a new object or edit an existing one
+* For multiple p
