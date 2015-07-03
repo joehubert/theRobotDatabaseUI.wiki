@@ -1,6 +1,6 @@
 Welcome to the theRobotDatabaseUI wiki!
 
-[[UI Requirements|UI-Requirements]]
+[[Application Requirements|Application-Requirements]]
 
 [[Auto-Link Requirements|Auto-Link-Requirements]]
 
