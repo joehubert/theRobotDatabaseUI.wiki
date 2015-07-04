@@ -49,7 +49,7 @@ For the initial release, the search page will display the same fields used in th
 ### Detail Page
 * The detail page displays the details for the selected (or random) organization.
 * The organization detail page will have these sections
-    * Properties
+    * General
     * Attributes
     * Market Segments
     * Robots
@@ -60,12 +60,56 @@ For the initial release, the search page will display the same fields used in th
 * The organization detail page will have a right-hand table of contents panel that tracks and links to the sections listed above.
 
 #### Section Details
-##### Properties
+##### General
+* This section will be a card with this organization information:
+    * Name
+    * URL
+    * Type
+    * Sector
 
-| Field | Database | Type | Notes|
-|-----|-----|-----|-----|
-|Name|||||
+##### Attributes
+* This section will be a card listing all the linked attributes for the organization
 
+##### Market Segments
+* This section will be a small table indicating
+    * Market Segment
+    * Percent of Business
+* Sorted by Percent of Business descending
+
+##### Robots
+* This section will be a table of the robots associated to the organization, sorted by rank ascending
+* Table will include
+    * Robot name
+    * Org involvement
+
+##### Locations
+* This section will be a table of the locations associated to the organization, sorted by rank ascending
+* Table will include
+    * Location Type
+    * Address 1
+    * Address 1
+    * Address 1
+    * City/Locality
+    * State/Region
+    * Postal Code
+    * Country
+
+##### Persons
+* This section will be a table of the persons associated to the organization, sorted by rank ascending
+* Table will include
+    * First + Middle + Last Name
+    * Title
+    * Start Date
+    * End Date
+
+##### Event History
+
+source query first, target second
+
+##### Links
+* Title
+* Link Type
+* Published Date
 
 
 ### Create
