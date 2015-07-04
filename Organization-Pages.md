@@ -12,7 +12,10 @@ To do...(pages related to companies and organizations in the robotics business..
     * Create
 
 ### Organization List
-This link delivers the user to a paginated display of all organizations. The default sort is by organization name acending.
+* This link delivers the user to a paginated display of all organizations.
+* The default sort is by organization name ascending.
+* The last column in the table will be an edit action icon for the authorized admin users only. Clicking this icon will deliver the user to the Edit page.
+
 #### Table
 | Field | Database | Notes |
 |-----|-----|-----|-----|
@@ -30,5 +33,18 @@ This link delivers the user to a paginated display of all organizations. The def
 |Attributes|Multi-Value|Match in list|
 |Locations In|Location Properties|See notes below|
 
+### Search
+For the initial release, the search page will display the same fields used in the left-hand filter panel for the list page.
+
+### Results
+* The results page will have the same structure as the List page.
+* The page will display the organizations matching the most recent search.
+* If no search has been submitted, the link will be disabled.
+* Results will be paginated.
+
+### Random
+* The random page is an instance of the Detail page.
+* The system will select and display an organization at random.
 
 
+### Create
