@@ -46,5 +46,26 @@ For the initial release, the search page will display the same fields used in th
 * The random page is an instance of the Detail page.
 * The system will select and display an organization at random.
 
+### Detail Page
+* The detail page displays the details for the selected (or random) organization.
+* The organization detail page will have these sections
+    * Properties
+    * Attributes
+    * Market Segments
+    * Robots
+    * Locations
+    * Persons
+    * Event History
+    * Links
+* The organization detail page will have a right-hand table of contents panel that tracks and links to the sections listed above.
+
+#### Section Details
+##### Properties
+
+| Field | Database | Type | Notes|
+|-----|-----|-----|-----|
+|Name|||||
+
+
 
 ### Create
