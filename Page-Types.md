@@ -41,4 +41,5 @@ There will be a set of page types that the application will utilize in different
 #### Create/Edit Pages
 * These pages are only used by the authorized admin user
 * These pages will allow the admin user to create a new object or edit an existing one
-* For multiple p
+* For properties that could have more than five options (for example, robot applications), the application will support a lookup dialog to associate the relevant property values.
+* The uniqueness and required aspects of values for objects will be driven by the rules defined in the database structure.
