@@ -87,11 +87,11 @@ For the initial release, the search page will display the same fields used in th
 * Table will include
     * Location Type
     * Address 1
-    * Address 1
-    * Address 1
+    * Address 2
+    * Address 3
     * City/Locality
     * State/Region
-    * Postal Code
+    * Postal Codess
     * Country
 
 ##### Persons
